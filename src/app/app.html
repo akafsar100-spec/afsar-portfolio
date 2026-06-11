@@ -1,0 +1,469 @@
+<!-- Header / Navigation Bar -->
+<header class="navbar-header glass-panel">
+  <div class="navbar-container">
+    <a href="#" class="nav-logo">
+      AFSAR<span class="gold-dot">.</span>
+    </a>
+
+    <!-- Desktop Nav Links -->
+    <nav class="desktop-nav">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="/abdul_kadhar_afsar_resume.pdf" download class="cta-button-outline">
+        <span>Resume</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download"
+          viewBox="0 0 16 16">
+          <path
+            d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+          <path
+            d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+        </svg>
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle" (click)="toggleMobileMenu()" aria-label="Toggle Navigation">
+        @if (!mobileMenuOpen()) {
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+          <path fill-rule="evenodd"
+            d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z" />
+        </svg>
+        } @else {
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+          <path
+            d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z" />
+        </svg>
+        }
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Nav Menu -->
+  <div class="mobile-nav-menu" [class.open]="mobileMenuOpen()">
+    <nav class="mobile-nav-links">
+      <a href="#about" class="mobile-link" (click)="closeMobileMenu()">About</a>
+      <a href="#skills" class="mobile-link" (click)="closeMobileMenu()">Skills</a>
+      <a href="#projects" class="mobile-link" (click)="closeMobileMenu()">Projects</a>
+      <a href="#experience" class="mobile-link" (click)="closeMobileMenu()">Experience</a>
+      <a href="#contact" class="mobile-link" (click)="closeMobileMenu()">Contact</a>
+      <a href="/afsar-resume.pdf" download class="mobile-cta-btn" (click)="closeMobileMenu()">Download Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main class="portfolio-container">
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <!-- Ambient Glow Backdrops -->
+    <div class="glow-sphere-1"></div>
+    <div class="glow-sphere-2"></div>
+
+    <div class="hero-grid">
+      <!-- Hero Text Content -->
+      <div class="hero-content">
+        <h2 class="hero-greeting text-gold-glow">Hello, I'm</h2>
+        <h1 class="hero-name gold-gradient-text">AFSAR</h1>
+        <h3 class="hero-title">Angular Developer & Python Full Stack Developer</h3>
+        <p class="hero-description">
+          Passionate about building responsive and user-friendly web applications using Angular, Python, FastAPI, and
+          modern web technologies. Skilled in creating clean, efficient, and scalable solutions through hands-on project
+          and internship experience.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#projects" class="cta-button-gold">
+            <span>Explore Projects</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path fill-rule="evenodd"
+                d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z" />
+            </svg>
+          </a>
+          <a href="/abdul_kadhar_afsar_resume.pdf" target="_blank" class="cta-button-outline">
+            <span>View Resume</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path fill-rule="evenodd"
+                d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L1.146 14.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0v-6z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visuals (Reference design geometry & photo) -->
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <!-- Ambient yellow background glow behind shape -->
+          <div class="image-bg-glow"></div>
+
+          <!-- Geometric Glowing Triangle Frame -->
+          <svg class="glowing-geometric-triangle" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#D4AF37" />
+                <stop offset="50%" stop-color="#FFF5CC" />
+                <stop offset="100%" stop-color="#9A7B1C" />
+              </linearGradient>
+              <filter id="glowFilter" x="-10%" y="-10%" width="120%" height="120%">
+                <feGaussianBlur stdDeviation="8" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Rounded golden triangle path -->
+            <path d="M 250 40 
+                     L 460 410 
+                     A 20 20 0 0 1 440 430 
+                     L 60 430 
+                     A 20 20 0 0 1 40 410 
+                     Z" stroke="url(#goldGradient)" stroke-width="5" filter="url(#glowFilter)" stroke-linejoin="round"
+              class="triangle-path" />
+          </svg>
+
+          <!-- Professional profile photo inside geometry -->
+          <div class="profile-photo-container">
+            <img src="/profile.jpg" alt="Afsar Portrait" class="profile-photo">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section scroll-section">
+    <div class="section-header">
+      <span class="section-tag font-semibold">WHO I AM</span>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="about-grid glass-panel">
+      <div class="about-details">
+        <h3 class="about-subtitle">Building Modern Web Applications with Modern Tech Stacks</h3>
+        <p class="about-text">
+          I am a B.Sc. Computer Science graduate with training in Angular, Python, FastAPI, NoSQL, HTML, CSS, and
+          JavaScript. I enjoy developing responsive user interfaces and building efficient web applications that deliver
+          a great user experience.
+        </p>
+        <p class="about-text">
+          Through my internship and personal projects, I have gained hands-on experience in full-stack development, REST
+          APIs, and database management. I am passionate about learning new technologies, writing clean and maintainable
+          code, and creating scalable web solutions.
+        </p>
+      </div>
+
+      <!-- Stats block -->
+      <div class="about-stats">
+        <div class="stat-card glass-panel">
+          <span class="stat-number gold-gradient-text">B.Sc.</span>
+          <span class="stat-label">Graduate</span>
+        </div>
+        <div class="stat-card glass-panel">
+          <span class="stat-number gold-gradient-text">Intern</span>
+          <span class="stat-label">Python Full Stack</span>
+        </div>
+        <div class="stat-card glass-panel">
+          <span class="stat-number gold-gradient-text">2+</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat-card glass-panel">
+          <span class="stat-number gold-gradient-text">Angular</span>
+          <span class="stat-label">Developer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section scroll-section">
+    <div class="section-header">
+      <span class="section-tag font-semibold">MY TOOLKIT</span>
+      <h2 class="section-title">Technical Expertise</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tab-bar">
+      <button class="filter-tab-btn" [class.active]="selectedSkillCategory() === 'all'"
+        (click)="setSkillCategory('all')">All Skills</button>
+      <button class="filter-tab-btn" [class.active]="selectedSkillCategory() === 'frontend'"
+        (click)="setSkillCategory('frontend')">Frontend Development</button>
+      <button class="filter-tab-btn" [class.active]="selectedSkillCategory() === 'backend'"
+        (click)="setSkillCategory('backend')">Backend & Databases</button>
+      <button class="filter-tab-btn" [class.active]="selectedSkillCategory() === 'tools'"
+        (click)="setSkillCategory('tools')">Tools & Frameworks</button>
+    </div>
+
+    <!-- Skills Grid -->
+    <div class="skills-grid">
+      @for (skill of filteredSkills(); track skill.name) {
+      <div class="skill-card glass-panel">
+        <div class="skill-info">
+          <span class="skill-name">{{ skill.name }}</span>
+        </div>
+        <p class="skill-desc">{{ skill.description }}</p>
+      </div>
+      }
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section scroll-section">
+    <div class="section-header">
+      <span class="section-tag font-semibold">MY WORK</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Project Filter Tabs -->
+    <div class="filter-tab-bar">
+      <button class="filter-tab-btn" [class.active]="selectedProjectCategory() === 'all'"
+        (click)="setProjectCategory('all')">All Work</button>
+      <button class="filter-tab-btn" [class.active]="selectedProjectCategory() === 'angular'"
+        (click)="setProjectCategory('angular')">Angular Apps</button>
+      <button class="filter-tab-btn" [class.active]="selectedProjectCategory() === 'python-fullstack'"
+        (click)="setProjectCategory('python-fullstack')">Python Full Stack</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+      @for (project of filteredProjects(); track project.title) {
+      <article class="project-card glass-panel" [class.featured]="project.featured">
+        <div class="project-image-wrapper">
+          <!-- Premium Status Badge -->
+          <div class="project-status-badge" [class.completed]="project.status === 'Completed'" [class.in-progress]="project.status !== 'Completed'">
+            <span class="status-dot"></span>
+            <span>{{ project.status }}</span>
+          </div>
+          <img [src]="project.image" [alt]="project.title" class="project-image">
+          <div class="project-image-overlay"></div>
+        </div>
+
+        <div class="project-info">
+          <div class="project-tags">
+            @for (tech of project.technologies; track tech) {
+            <span class="project-tag-badge">{{ tech }}</span>
+            }
+          </div>
+          <h3 class="project-title">{{ project.title }}</h3>
+          <p class="project-desc">{{ project.description }}</p>
+          
+          <!-- Premium Action Buttons -->
+          <div class="project-actions">
+            @if (project.demoUrl) {
+            <a [href]="project.demoUrl" target="_blank" class="project-action-btn primary-gold">
+              <span>Live Demo</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/>
+                <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/>
+              </svg>
+            </a>
+            } @else {
+            <button disabled class="project-action-btn disabled-soon" title="Coming Soon">
+              <span>Coming Soon</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-clock-history" viewBox="0 0 16 16">
+                <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022l-.074 1.019zm2.006.254a6.95 6.95 0 0 0-.507-.291l.387-.937c.2.082.393.177.58.283l-.46.945zm1.882.854a6.96 6.96 0 0 0-.414-.414l.707-.707c.17.17.329.35.478.537l-.771.584zM14 6h1v.5h-1V6zm.022-.589l1.019-.074a8.04 8.04 0 0 1-.022.663h-1.02a7.04 7.04 0 0 0 .023-.589zm-.254-2.006a7.03 7.03 0 0 0-.291-.507l.945-.46c.106.187.201.38.283.58l-.937.387zm-.854-1.882a7.03 7.03 0 0 0-.414-.414l.584-.771c.187.149.367.308.537.478l-.707.707zM6 14H5v-1h1v1zm.589.978l-.074-1.019a7.051 7.051 0 0 0 .589-.023v1.02a8.057 8.057 0 0 1-.605-.022zm2.006-.254l-.387-.937c.18-.082.36-.177.507-.291l.46.945c-.187.106-.38.201-.58.283zm1.882-.854l-.771-.584c.149-.187.308-.367.478-.537l.707.707c-.17.17-.35.329-.537.478zM14 10h1v-.5h-1V10zm.022.589l1.019.074a8.04 8.04 0 0 0-.022-.663h-1.02c.007.2.015.39.023.589zm-.254 2.006a7.03 7.03 0 0 0-.291.507l.937.387c-.082.2-.177.393-.283.58l-.945-.46zm-.854 1.882a7.03 7.03 0 0 0-.414.414l.707.707c-.17-.17-.35-.329-.478-.537l-.584.771zM2 10H1v-.5h1V10zm-.022.589l-1.019.074c-.007-.22-.015-.42-.022-.663h1.02c-.007.2-.015.39-.022.589zm.254 2.006a7.03 7.03 0 0 0 .291.507l-.937.387a8.1 8.1 0 0 1-.283-.58l.945-.46zm.854 1.882c.13.149.27.298.414.414l-.707.707a8.1 8.1 0 0 1-.537-.478l.584-.771zM6 2H5v1H4V2h2zm-.589-1.019c.2-.007.39-.015.589-.022v1.02c-.198.007-.39.015-.589.023l-.074-1.021zm-2.006.254c.187-.082.38-.177.58-.283l.46.945c-.147.114-.327.209-.507.291l-.387-.937zm-1.882.854c.17-.17.35-.329.537-.478l.584.771c-.17.149-.329.308-.478.537l-.707-.707zM8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+              </svg>
+            </button>
+            }
+            @if (project.githubUrl) {
+            <a [href]="project.githubUrl" target="_blank" class="project-action-btn outline-gold">
+              <span>GitHub</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+              </svg>
+            </a>
+            }
+          </div>
+        </div>
+      </article>
+      }
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience-section scroll-section">
+    <div class="section-header">
+      <span class="section-tag font-semibold">MY JOURNEY</span>
+      <h2 class="section-title">Work Experience</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Timeline Container -->
+    <div class="timeline-container">
+      <!-- Vertical Center Line -->
+      <div class="timeline-line"></div>
+
+      <!-- Experience Nodes -->
+      @for (exp of experiences(); track exp.role; let idx = $index) {
+      <div class="timeline-item" [class.left-aligned]="idx % 2 === 0" [class.right-aligned]="idx % 2 !== 0">
+        <!-- Central Dot node -->
+        <div class="timeline-node">
+          <div class="node-inner"></div>
+        </div>
+
+        <!-- Glassmorphic Info Card -->
+        <div class="timeline-card glass-panel">
+          <span class="exp-period text-gold-glow font-semibold">{{ exp.period }}</span>
+          <h3 class="exp-role">{{ exp.role }}</h3>
+          <h4 class="exp-company">{{ exp.company }}</h4>
+          <ul class="exp-bullet-list">
+            @for (point of exp.description; track point) {
+            <li class="exp-bullet-item">{{ point }}</li>
+            }
+          </ul>
+        </div>
+      </div>
+      }
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section scroll-section">
+    <div class="section-header">
+      <span class="section-tag font-semibold">GET IN TOUCH</span>
+      <h2 class="section-title">Contact Me</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Left side: contact stats card -->
+      <div class="contact-info-panel glass-panel">
+        <h3 class="contact-panel-title">Let's Connect and Build Something Great</h3>
+        <p class="contact-panel-desc">
+          I am currently seeking opportunities as an Angular and Python Full Stack Developer. Feel free to reach out for
+          job opportunities, collaborations, or professional discussions.
+        </p>
+
+        <div class="contact-links-list">
+          <div class="contact-link-item">
+            <div class="icon-wrapper">
+              <!-- Envelope Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="var(--accent-gold)"
+                viewBox="0 0 16 16">
+                <path
+                  d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.758 2.855L15 11.114v-5.73zm-.03 4.992L10.27 7.64 8 9.07 5.73 7.64 1.03 11.375A1 1 0 0 0 2 12h12a1 1 0 0 0 .97-.625zM1 11.114l4.758-2.876L1 5.383v5.73z" />
+              </svg>
+            </div>
+            <div class="link-details">
+              <span class="detail-label">Email</span>
+              <a href="mailto:akafsar100@gmail.com" class="detail-val">akafsar100@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-link-item">
+            <div class="icon-wrapper">
+              <!-- Location Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="var(--accent-gold)"
+                viewBox="0 0 16 16">
+                <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
+              </svg>
+            </div>
+            <div class="link-details">
+              <span class="detail-label">Location</span>
+              <span class="detail-val">Tuticorin, Tamil Nadu (Remote Available)</span>
+            </div>
+          </div>
+
+          <div class="contact-link-item">
+            <div class="icon-wrapper">
+              <!-- Github Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="var(--accent-gold)"
+                viewBox="0 0 16 16">
+                <path
+                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+              </svg>
+            </div>
+            <div class="link-details">
+              <span class="detail-label">GitHub</span>
+              <a href="https://github.com/akafsar100-spec" target="_blank"
+                class="detail-val">github.com/akafsar100-spec</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right side: Contact form -->
+      <div class="contact-form-panel glass-panel">
+        <form (ngSubmit)="handleSubmit()" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" [ngModel]="formName()" (ngModelChange)="formName.set($event)"
+                placeholder="Enter your name" required class="form-input">
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" [ngModel]="formEmail()"
+                (ngModelChange)="formEmail.set($event)" placeholder="Enter your email" required class="form-input">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" name="subject" [ngModel]="formSubject()"
+              (ngModelChange)="formSubject.set($event)" placeholder="How can I help you?" class="form-input">
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" [ngModel]="formMessage()" (ngModelChange)="formMessage.set($event)"
+              rows="6" placeholder="Write your message here..." required class="form-textarea"></textarea>
+          </div>
+
+          <!-- Toast feedback alerts -->
+          @if (formStatus() === 'success') {
+          <div class="alert-success glass-panel">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#D4AF37" viewBox="0 0 16 16">
+              <path
+                d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" />
+            </svg>
+            <span>Message sent successfully! I will get back to you shortly.</span>
+          </div>
+          }
+
+          @if (formStatus() === 'error') {
+          <div class="alert-error glass-panel">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#ea4335" viewBox="0 0 16 16">
+              <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+              <path
+                d="M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0zM7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 4.995z" />
+            </svg>
+            <span>Please fill in all required fields correctly.</span>
+          </div>
+          }
+
+          <button type="submit" [disabled]="formStatus() === 'submitting'" class="cta-button-gold w-full flex-center">
+            @if (formStatus() !== 'submitting') {
+            <span>Send Message</span>
+            } @else {
+            <span class="loading-spinner"></span>
+            }
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="portfolio-footer">
+  <div class="footer-divider"></div>
+  <div class="footer-container">
+    <span class="footer-copyright">&copy; 2026 AFSAR. All Rights Reserved. Built with Angular & Python backend.</span>
+
+    <div class="footer-social-links">
+      <a href="https://github.com/akafsar100-spec" target="_blank" aria-label="Github"
+        class="footer-social-link">GitHub</a>
+      <a href="https://www.linkedin.com/in/akafsar10/" target="_blank" aria-label="LinkedIn"
+        class="footer-social-link">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<router-outlet></router-outlet>
