@@ -1,6 +1,7 @@
 import { Component, signal, computed } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { FormsModule } from '@angular/forms';
+import emailjs from '@emailjs/browser';
 
 interface Skill {
   name: string;
@@ -148,15 +149,40 @@ export class App {
   }
 
   handleSubmit() {
-    if (!this.formName() || !this.formEmail() || !this.formMessage()) {
+    const name = this.formName().trim();
+    const email = this.formEmail().trim();
+    const subject = this.formSubject().trim();
+    const message = this.formMessage().trim();
+
+    // Field Validation
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    
+    if (
+      name.length < 2 ||
+      !emailRegex.test(email) ||
+      subject.length < 3 ||
+      message.length < 10
+    ) {
       this.formStatus.set('error');
       return;
     }
 
     this.formStatus.set('submitting');
-    
-    // Simulate API delay
-    setTimeout(() => {
+
+    const templateParams = {
+      name: name,
+      email: email,
+      subject: subject,
+      message: message,
+      from_name: name,
+      from_email: email,
+      to_email: 'akafsar100@gmail.com'
+    };
+
+    emailjs.send('service_2x2amcr', 'template_n3tin54', templateParams, {
+      publicKey: 'F2nunKimnXhyEsq2y'
+    })
+    .then(() => {
       this.formStatus.set('success');
       // Clear fields
       this.formName.set('');
@@ -168,6 +194,10 @@ export class App {
       setTimeout(() => {
         this.formStatus.set('idle');
       }, 5000);
-    }, 1500);
+    })
+    .catch((error) => {
+      console.error('EmailJS Error:', error);
+      this.formStatus.set('error');
+    });
   }
 }
